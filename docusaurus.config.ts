@@ -92,19 +92,11 @@ const config: Config = {
           },
           {
             to: '/about/RFC',
-            from: '/RFC',
-          },
-          {
-            to: '/about/RFC',
             from: '/rfc',
           },
           {
             to: '/about/contributing',
             from: '/contributing',
-          },
-          {
-            to: '/about/contributing',
-            from: '/CONTRIBUTING',
           },
           {
             to: '/about/about-us',

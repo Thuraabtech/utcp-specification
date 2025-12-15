@@ -61,6 +61,7 @@ npm install @utcp/core @utcp/http
 {
   "manual_version": "1.0.0",
   "utcp_version": "1.0.1",
+  "allowed_protocols": ["http"],
   "tools": [{
     "name": "get_weather",
     "description": "Get current weather for a location",

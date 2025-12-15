@@ -64,6 +64,7 @@ exclude=["tool1"]
 
 - utcp_version: str
 - manual_version: str
+- allowed_protocols: Optional[List[str]]
 - tools: List[[Tool](./tool.md#tool)]
 
 ---

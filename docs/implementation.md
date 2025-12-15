@@ -28,6 +28,7 @@ Create an HTTP endpoint that serves a UTCP manual:
 {
   "manual_version": "1.0.0",
   "utcp_version": "1.0.1",
+  "allowed_protocols": ["http"],
   "info": {
     "title": "Weather API",
     "version": "1.0.0"
@@ -95,6 +96,7 @@ A UTCP manual is a JSON document that describes available tools and how to call 
 {
   "manual_version": "1.0.0",
   "utcp_version": "1.0.1",
+  "allowed_protocols": ["http"],
   "info": {
     "title": "API Name",
     "version": "1.0.0",
